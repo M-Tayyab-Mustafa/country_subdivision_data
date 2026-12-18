@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-31T11:45:40.000Z",
+  "generatedAt": "2026-12-18T09:00:24.000Z",
   "upstreamRepository": "dr5hn/countries-states-cities-database",
-  "upstreamCommit": "925204e26d6a478f6b8af56eb516030b00e38e0a",
+  "upstreamCommit": "d6b34cb26fdc6b2912a3babab6e20e0af782bd20",
   "upstreamRelease": null,
   "countries": 250,
   "subdivisions": 5327,
-  "cities": 152375,
-  "sha256": "192f808d7b4876e5a6780a53f0c9be133b22f378f96dfe14f8cf4a847fb90d43",
+  "cities": 172352,
+  "sha256": "e85751e84b7e24706e81a2a9fa482e35e768d60af4f6786141dadf652a9353ac",
   "generatorVersion": "1.0.1",
   "license": "ODbL-1.0",
-  "compressedBytes": 3582207,
-  "uncompressedBytes": 41393197,
+  "compressedBytes": 3971471,
+  "uncompressedBytes": 46723527,
   "checksumFiles": [
     "countries.json",
     "countries/AD.json.gz",
@@ -350,11 +350,11 @@
     {
       "countryCode": "AR",
       "path": "countries/AR.json.gz",
-      "sha256": "f77e646a4e2cc8c01fa27b97e22c35535576b1f2ef1b9c6201e14a91dc662681",
+      "sha256": "b29a4b965687ec380f55f29ba8634331fbc906df6492318822fa14b46a7cc014",
       "subdivisions": 24,
       "cities": 1022,
-      "compressedBytes": 27054,
-      "uncompressedBytes": 288524
+      "compressedBytes": 26928,
+      "uncompressedBytes": 287737
     },
     {
       "countryCode": "AS",
@@ -377,11 +377,11 @@
     {
       "countryCode": "AU",
       "path": "countries/AU.json.gz",
-      "sha256": "939c6ebc525caa19798d496e4752580762bf71e2b0f2b32dbd08a57a079806ec",
+      "sha256": "133d1cb1d648b1ece608ca567a61faa888a564e59d966daf967ae275d5f56230",
       "subdivisions": 8,
       "cities": 4145,
-      "compressedBytes": 88578,
-      "uncompressedBytes": 1105384
+      "compressedBytes": 88360,
+      "uncompressedBytes": 1105488
     },
     {
       "countryCode": "AW",
@@ -539,11 +539,11 @@
     {
       "countryCode": "BR",
       "path": "countries/BR.json.gz",
-      "sha256": "c31de5e2cbf4d98f96eda5576a52435364d2fd1f129fd7f940764cc3128765f4",
+      "sha256": "845623b21adc68d57387caaea69896e0651c80893a16e53be07c25e9a5408c6a",
       "subdivisions": 27,
-      "cities": 5628,
-      "compressedBytes": 132849,
-      "uncompressedBytes": 1515692
+      "cities": 5876,
+      "compressedBytes": 137613,
+      "uncompressedBytes": 1581049
     },
     {
       "countryCode": "BS",
@@ -602,11 +602,11 @@
     {
       "countryCode": "CA",
       "path": "countries/CA.json.gz",
-      "sha256": "76d89b7f9b80b7d69ebf9366c408e32b968ff913c5b090f65ccb316a43772586",
+      "sha256": "c706fa8147094248f1c10adcae5ace1231b5d69423b8541dd86b8808253850df",
       "subdivisions": 13,
       "cities": 1091,
-      "compressedBytes": 26216,
-      "uncompressedBytes": 290998
+      "compressedBytes": 26226,
+      "uncompressedBytes": 291086
     },
     {
       "countryCode": "CC",
@@ -674,11 +674,11 @@
     {
       "countryCode": "CL",
       "path": "countries/CL.json.gz",
-      "sha256": "9c69431669828c884dc9d47251345fee92fff00d1deb949110e24ae7707bbe9e",
+      "sha256": "db98a077fd0c5283f4115448d4d6f976786f7e8c391fa68217ea53ddb880501f",
       "subdivisions": 16,
       "cities": 308,
-      "compressedBytes": 7799,
-      "uncompressedBytes": 85621
+      "compressedBytes": 7794,
+      "uncompressedBytes": 85603
     },
     {
       "countryCode": "CM",
@@ -692,11 +692,11 @@
     {
       "countryCode": "CN",
       "path": "countries/CN.json.gz",
-      "sha256": "ee53ca3e15e4793ce681d132b6c442f87fd748649ea251cea293404b3e30f50e",
+      "sha256": "eb0e308ad62a9c80c5d57706f16e0710c7a62016a8854e0da7f8a5341cbd388a",
       "subdivisions": 34,
       "cities": 4104,
-      "compressedBytes": 88605,
-      "uncompressedBytes": 1081994
+      "compressedBytes": 88610,
+      "uncompressedBytes": 1082011
     },
     {
       "countryCode": "CO",
@@ -719,11 +719,11 @@
     {
       "countryCode": "CU",
       "path": "countries/CU.json.gz",
-      "sha256": "597c28c4055ac957c03f6cf8c513f805ca657bd65ba8fc2cafc7f23e80875fa1",
+      "sha256": "ba935b7be5db0fe55aaac8e32020b65348349826191b25a190ef486e36dfd49c",
       "subdivisions": 16,
-      "cities": 195,
-      "compressedBytes": 5387,
-      "uncompressedBytes": 55028
+      "cities": 258,
+      "compressedBytes": 6626,
+      "uncompressedBytes": 71941
     },
     {
       "countryCode": "CV",
@@ -827,11 +827,11 @@
     {
       "countryCode": "EC",
       "path": "countries/EC.json.gz",
-      "sha256": "215e9a965dfe0ba34705f632fc5c980c76197fc90a04a1f8d9bfaee0ffd7ead4",
+      "sha256": "fcca7501ba9485ee4139e586d19e5a3b844bdc890fb45169175182d2332dea3f",
       "subdivisions": 24,
-      "cities": 133,
-      "compressedBytes": 4297,
-      "uncompressedBytes": 40379
+      "cities": 139,
+      "compressedBytes": 4454,
+      "uncompressedBytes": 41963
     },
     {
       "countryCode": "EE",
@@ -872,11 +872,11 @@
     {
       "countryCode": "ES",
       "path": "countries/ES.json.gz",
-      "sha256": "f7fdaed1c3a10b007bdee309bf134b87dfe1575b803f0f98a13385f829b89f26",
+      "sha256": "d5385baea6de7dc19a34b13b975d63e34f014fbfaa6034816cc653b5bcfa6e60",
       "subdivisions": 69,
-      "cities": 8301,
-      "compressedBytes": 194170,
-      "uncompressedBytes": 2214326
+      "cities": 9059,
+      "compressedBytes": 207665,
+      "uncompressedBytes": 2416817
     },
     {
       "countryCode": "ET",
@@ -935,11 +935,11 @@
     {
       "countryCode": "FR",
       "path": "countries/FR.json.gz",
-      "sha256": "5fe70e653582f4db3229f8022af5a8e980d1583abfdd5e017e7be26052c46d41",
+      "sha256": "eb8d8bb59324ee85abaeeff23268a72714dec242c701a6a42ab6328c287b382d",
       "subdivisions": 124,
-      "cities": 10429,
-      "compressedBytes": 241584,
-      "uncompressedBytes": 2757842
+      "cities": 10497,
+      "compressedBytes": 243589,
+      "uncompressedBytes": 2776575
     },
     {
       "countryCode": "GA",
@@ -953,11 +953,11 @@
     {
       "countryCode": "GB",
       "path": "countries/GB.json.gz",
-      "sha256": "3fd6b1a51f93fa0355b09de02b6673e9ed3ac7daf86e166e24f205947900ee12",
+      "sha256": "284f5f82c8e583eea8281d244fe3508d3cad4e0abe22509714082dea5fa2d392",
       "subdivisions": 221,
       "cities": 3747,
-      "compressedBytes": 93690,
-      "uncompressedBytes": 1030716
+      "compressedBytes": 93750,
+      "uncompressedBytes": 1030720
     },
     {
       "countryCode": "GD",
@@ -1169,11 +1169,11 @@
     {
       "countryCode": "ID",
       "path": "countries/ID.json.gz",
-      "sha256": "2bcff7bf038ec6a69ff23af67716a1c03e337124597931e34c47e8a80f5c7485",
+      "sha256": "fdaf7c1b17b928f5f34e028f0e737ff81ac29622ab025882b8c2337631aa0904",
       "subdivisions": 45,
       "cities": 710,
-      "compressedBytes": 18218,
-      "uncompressedBytes": 194881
+      "compressedBytes": 18220,
+      "uncompressedBytes": 194887
     },
     {
       "countryCode": "IE",
@@ -1250,11 +1250,11 @@
     {
       "countryCode": "IT",
       "path": "countries/IT.json.gz",
-      "sha256": "8b7db2a6dcdccc2d6faf3a909b4ba5eaca30c33f36d664c92648326ccdcdc4d9",
+      "sha256": "7b32a3ed99735bf8a1dd6487b7256df1c435cd9b5995a906e1a6834ff34647ee",
       "subdivisions": 129,
-      "cities": 10216,
-      "compressedBytes": 234540,
-      "uncompressedBytes": 2697498
+      "cities": 10219,
+      "compressedBytes": 234597,
+      "uncompressedBytes": 2698309
     },
     {
       "countryCode": "JE",
@@ -1322,11 +1322,11 @@
     {
       "countryCode": "KI",
       "path": "countries/KI.json.gz",
-      "sha256": "9dbdea64a827da2bac5914c2fc0575604972d7703572dfff9649c2c16102b974",
+      "sha256": "986b16bd70271e6a1d68f3198fac91eb1f5717ee873f5b98c579413a64b88a90",
       "subdivisions": 3,
       "cities": 37,
-      "compressedBytes": 1145,
-      "uncompressedBytes": 10423
+      "compressedBytes": 1140,
+      "uncompressedBytes": 10420
     },
     {
       "countryCode": "KM",
@@ -1385,11 +1385,11 @@
     {
       "countryCode": "KZ",
       "path": "countries/KZ.json.gz",
-      "sha256": "53c42372c1a11a957c61103a7e324dc3714a535bdeeed63960658cd70c892a38",
+      "sha256": "bd907f53fe9f22e155b96bf3fd9dd66566a417ab939a0e7708e02e6f5f7f5616",
       "subdivisions": 20,
       "cities": 270,
-      "compressedBytes": 7502,
-      "uncompressedBytes": 73670
+      "compressedBytes": 7548,
+      "uncompressedBytes": 73688
     },
     {
       "countryCode": "LA",
@@ -1547,11 +1547,11 @@
     {
       "countryCode": "MH",
       "path": "countries/MH.json.gz",
-      "sha256": "74ab2f0f7100b02d8dd88fcdf66e769b95e28b2c23e48d4286b81a58c5274ab2",
+      "sha256": "4b3186b15728fb4584cfbbb2230b08664c3f52a83d371a600f597cf622c401f2",
       "subdivisions": 26,
       "cities": 26,
-      "compressedBytes": 1408,
-      "uncompressedBytes": 12551
+      "compressedBytes": 1406,
+      "uncompressedBytes": 12488
     },
     {
       "countryCode": "MK",
@@ -1583,11 +1583,11 @@
     {
       "countryCode": "MN",
       "path": "countries/MN.json.gz",
-      "sha256": "be2e0e96d0e36760c637a8e42c4e54da444ec40153119c30ca818eba7449ae4f",
+      "sha256": "b584029a7015e3224374e73a5f1752cb7d3abc7e5141505fedbf200fbbbc3646",
       "subdivisions": 22,
       "cities": 41,
-      "compressedBytes": 2012,
-      "uncompressedBytes": 15627
+      "compressedBytes": 1996,
+      "uncompressedBytes": 15632
     },
     {
       "countryCode": "MO",
@@ -1673,20 +1673,20 @@
     {
       "countryCode": "MX",
       "path": "countries/MX.json.gz",
-      "sha256": "bde36d35e63381a5b544763b6c483e15d636ae913b87c606c28e0f9d81701416",
+      "sha256": "2ea16e3d63a7bdebbe7bbb3ad13ec300d65a4e86b05e098439fd6ce8eb5a2c67",
       "subdivisions": 32,
-      "cities": 9308,
-      "compressedBytes": 222207,
-      "uncompressedBytes": 2565136
+      "cities": 11146,
+      "compressedBytes": 251900,
+      "uncompressedBytes": 3070646
     },
     {
       "countryCode": "MY",
       "path": "countries/MY.json.gz",
-      "sha256": "026482027281bb0c95cabf9f46227f82b40262816ace81ca86829ff95f52a44b",
+      "sha256": "bca566d2a5a0c11527db33ddad062fdc1738fb18a368b9efc1c6899e73d64615",
       "subdivisions": 16,
       "cities": 250,
-      "compressedBytes": 6187,
-      "uncompressedBytes": 69399
+      "compressedBytes": 6266,
+      "uncompressedBytes": 69507
     },
     {
       "countryCode": "MZ",
@@ -1736,11 +1736,11 @@
     {
       "countryCode": "NG",
       "path": "countries/NG.json.gz",
-      "sha256": "b72293cd1309398b32b331c737f4b7f787c2f1dbca0f99129519c6684794973e",
+      "sha256": "c9acb0aab7ef0c965525d1bf718c45ffa8256bd9a3e6f44317420264f79fabc0",
       "subdivisions": 37,
-      "cities": 513,
-      "compressedBytes": 12957,
-      "uncompressedBytes": 138589
+      "cities": 1104,
+      "compressedBytes": 24032,
+      "uncompressedBytes": 288206
     },
     {
       "countryCode": "NI",
@@ -1754,11 +1754,11 @@
     {
       "countryCode": "NL",
       "path": "countries/NL.json.gz",
-      "sha256": "8746850156572bec984af6913ac79a4e11266890c9a17248e9a12cdbdd186da2",
+      "sha256": "a2b4e902a55595d3fa7156ee38cf52672a1d63a930e38ca92be3409fa4c84e73",
       "subdivisions": 12,
-      "cities": 1651,
-      "compressedBytes": 32404,
-      "uncompressedBytes": 435986
+      "cities": 1665,
+      "compressedBytes": 32745,
+      "uncompressedBytes": 439807
     },
     {
       "countryCode": "NO",
@@ -1862,20 +1862,20 @@
     {
       "countryCode": "PK",
       "path": "countries/PK.json.gz",
-      "sha256": "ccd05acfc3f9bad84012da893d266d3fd2b1073ff0e86f036e82522fbf219e72",
+      "sha256": "c61394da150c6503a800cee02af0b16bc4d45f45b76dfb9c7a5edfba93744701",
       "subdivisions": 7,
-      "cities": 458,
-      "compressedBytes": 10818,
-      "uncompressedBytes": 120574
+      "cities": 491,
+      "compressedBytes": 11539,
+      "uncompressedBytes": 129220
     },
     {
       "countryCode": "PL",
       "path": "countries/PL.json.gz",
-      "sha256": "541a45f36eaaf460990f05af65b4a5f21e3e2d9c4ea2407dba009492a7145984",
+      "sha256": "b593983fdb1f6f64806a7ee34dc1c8dc059dfc4de60a015ef4fb00b706a48e9f",
       "subdivisions": 16,
-      "cities": 2810,
-      "compressedBytes": 61994,
-      "uncompressedBytes": 737981
+      "cities": 4637,
+      "compressedBytes": 89479,
+      "uncompressedBytes": 1222240
     },
     {
       "countryCode": "PM",
@@ -1898,29 +1898,29 @@
     {
       "countryCode": "PR",
       "path": "countries/PR.json.gz",
-      "sha256": "c8624fbedd66406d7262cd1f0d951317bb99b1740e5911b8504ec7cbda328640",
+      "sha256": "189035b86cd474f702e49b1394e67526ff28bf6c17abf4aa9cc95107648e08bd",
       "subdivisions": 78,
-      "cities": 78,
-      "compressedBytes": 4010,
-      "uncompressedBytes": 38385
+      "cities": 80,
+      "compressedBytes": 4063,
+      "uncompressedBytes": 38937
     },
     {
       "countryCode": "PS",
       "path": "countries/PS.json.gz",
-      "sha256": "534d71adcd476fd8ad3ca702635041dd185611648450d3533afbe0f8c98d5d23",
+      "sha256": "cd1c88ad70e5ec26dcbc72a3665fc628a666387e6736a09e6611f42a637b92b2",
       "subdivisions": 16,
       "cities": 134,
-      "compressedBytes": 4100,
-      "uncompressedBytes": 38819
+      "compressedBytes": 4062,
+      "uncompressedBytes": 38961
     },
     {
       "countryCode": "PT",
       "path": "countries/PT.json.gz",
-      "sha256": "09ab3f848c1894d4e5e9187e2bb2af0735bdac2a0454901c5d9ced4f1c13b10b",
+      "sha256": "5a3328c32c60b4f3754d7b81458c74c478e051ed270c5a0c28bc60fda364c6ec",
       "subdivisions": 20,
       "cities": 1276,
-      "compressedBytes": 28504,
-      "uncompressedBytes": 342162
+      "compressedBytes": 28505,
+      "uncompressedBytes": 342168
     },
     {
       "countryCode": "PW",
@@ -1961,11 +1961,11 @@
     {
       "countryCode": "RO",
       "path": "countries/RO.json.gz",
-      "sha256": "b171c414eb6c143d0ce036e6fb80a0f26e65293c07d9271132e42ca3a4d7885f",
+      "sha256": "f6815108f374a35e387225483e41e9b88786e937ef021256156f8108fc732b30",
       "subdivisions": 42,
-      "cities": 7948,
-      "compressedBytes": 147195,
-      "uncompressedBytes": 2104712
+      "cities": 8250,
+      "compressedBytes": 152630,
+      "uncompressedBytes": 2185512
     },
     {
       "countryCode": "RS",
@@ -1979,11 +1979,11 @@
     {
       "countryCode": "RU",
       "path": "countries/RU.json.gz",
-      "sha256": "c330b59476025f5d8a771628d79bd8476d4b8576a7fb48504e25613d26d4231f",
+      "sha256": "102e0fed0819bc6298348986d22e0c7ebbbdbc748fa203334818ddd5a9d4c48a",
       "subdivisions": 83,
       "cities": 5269,
-      "compressedBytes": 124684,
-      "uncompressedBytes": 1409488
+      "compressedBytes": 124702,
+      "uncompressedBytes": 1409714
     },
     {
       "countryCode": "RW",
@@ -2357,29 +2357,29 @@
     {
       "countryCode": "US",
       "path": "countries/US.json.gz",
-      "sha256": "cbfceeccb2701d67a149428fe90000d4c34c79a9f47315dd253d62319525eb07",
+      "sha256": "3dfeb368b9586e31ec2d02c37f9008675f3728dbef8de418535c24c8810f6cfa",
       "subdivisions": 60,
-      "cities": 17317,
-      "compressedBytes": 381414,
-      "uncompressedBytes": 4630089
+      "cities": 31536,
+      "compressedBytes": 674220,
+      "uncompressedBytes": 8420096
     },
     {
       "countryCode": "UY",
       "path": "countries/UY.json.gz",
-      "sha256": "ef6da1f19473b781bdf1168a0d9c5c1cf6b1278be492012a08ac33413239d08a",
+      "sha256": "c5ab0bda909692c818988f94f1c794675d43b1db9bcff48dc898107560624e13",
       "subdivisions": 19,
-      "cities": 2008,
-      "compressedBytes": 52452,
-      "uncompressedBytes": 563779
+      "cities": 2013,
+      "compressedBytes": 52590,
+      "uncompressedBytes": 565174
     },
     {
       "countryCode": "UZ",
       "path": "countries/UZ.json.gz",
-      "sha256": "ca732d0ba4c1149060b205b238b023dc0505cb8bb86300839456e6fe82c1b292",
+      "sha256": "6b14063f3faee9c852b91c30c87c5dd0befe6cac04b25b1d33594e397a93d9a9",
       "subdivisions": 14,
       "cities": 162,
-      "compressedBytes": 4469,
-      "uncompressedBytes": 45512
+      "compressedBytes": 4458,
+      "uncompressedBytes": 45493
     },
     {
       "countryCode": "VA",

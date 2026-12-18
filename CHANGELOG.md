@@ -1,3 +1,19 @@
+## 0.0.7
+
+### Toolchain
+
+- Updated the pinned Flutter stable SDK from `3.47.9` to `3.50.3`.
+- The minimum supported Flutter SDK remains unchanged.
+
+### Data
+
+- Updated the country, subdivision, and city snapshot.
+- Updated the upstream database commit from `925204e26d6a478f6b8af56eb516030b00e38e0a` to `d6b34cb26fdc6b2912a3babab6e20e0af782bd20`.
+
+### Validation
+
+- Passed formatting, analysis, tests, snapshot integrity, Nigeria regression, and pub.dev publication dry-run.
+
 ## 0.0.6
 
 ### Toolchain
