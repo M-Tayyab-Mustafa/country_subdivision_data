@@ -2,7 +2,7 @@
 
 - Countries: 250
 - Subdivisions: 5327
-- Cities: 152375
-- Compressed country data: 3582207 bytes
-- Uncompressed country data: 41393197 bytes
-- Snapshot SHA-256: `192f808d7b4876e5a6780a53f0c9be133b22f378f96dfe14f8cf4a847fb90d43`
+- Cities: 172352
+- Compressed country data: 3971471 bytes
+- Uncompressed country data: 46723527 bytes
+- Snapshot SHA-256: `e85751e84b7e24706e81a2a9fa482e35e768d60af4f6786141dadf652a9353ac`
